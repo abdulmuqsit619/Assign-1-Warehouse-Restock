@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: warehouse_restock
+Version: 0.1.0
+Summary: Python project that validates a warehouse's restock manifest
+Requires-Python: >=3.11
+Requires-Dist: pydantic>=2.7
+Requires-Dist: pydantic-settings>=2.3
+Requires-Dist: faker>25.0
+Provides-Extra: test
+Requires-Dist: pytest>=8.0; extra == "test"
+Requires-Dist: pytest-asyncio>=0.23; extra == "test"

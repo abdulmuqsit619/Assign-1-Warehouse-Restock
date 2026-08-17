@@ -1,0 +1,14 @@
+pyproject.toml
+test/test_invalid_field.py
+test/test_manifest_batch.py
+test/test_missing_manifest.py
+test/test_row_valid.py
+warehouse_restock/__init__.py
+warehouse_restock/data.py
+warehouse_restock/model.py
+warehouse_restock/store_error.py
+warehouse_restock.egg-info/PKG-INFO
+warehouse_restock.egg-info/SOURCES.txt
+warehouse_restock.egg-info/dependency_links.txt
+warehouse_restock.egg-info/requires.txt
+warehouse_restock.egg-info/top_level.txt

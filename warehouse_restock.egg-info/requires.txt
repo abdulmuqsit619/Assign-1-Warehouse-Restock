@@ -1,0 +1,7 @@
+pydantic>=2.7
+pydantic-settings>=2.3
+faker>25.0
+
+[test]
+pytest>=8.0
+pytest-asyncio>=0.23

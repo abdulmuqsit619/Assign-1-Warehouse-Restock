@@ -1,0 +1,11 @@
+**A pytest suite** (at least 5 tests, in its own test file — e.g. `tests/test_loader.py` — importing from your source module rather than duplicating logic) covering:
+- A valid row loads correctly
+- One `@pytest.mark.parametrize` test covering three invalid-field cases
+  in a single test body — an out-of-set `category`, a non-positive
+  `quantity`, and a non-positive `unit_cost` — each asserting
+  `pytest.raises(ValidationError)`
+- Loading the **provided** `restock_manifest.json` (see below) returns
+  exactly 8 valid items and 4 errors — this is your proof that the loader
+  handles a realistic, mixed-quality batch correctly
+- A missing manifest path raises your custom exception, verified with
+  `pytest.raises`
